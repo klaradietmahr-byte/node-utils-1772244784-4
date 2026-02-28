@@ -1,0 +1,13 @@
+{
+  "name": "node-utils-1772244784-4",
+  "version": "1.0.0",
+  "description": "Professional library for modern development",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src"
+  },
+  "author": "klaradietmahr-byte",
+  "license": "MIT"
+}
